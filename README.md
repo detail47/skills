@@ -7,6 +7,7 @@
 | Skill | 说明 |
 | --- | --- |
 | [adaptive-wallpaper](adaptive-wallpaper/SKILL.md) | 根据图片特质选择艺术风格并生成壁纸，支持构图、细节、明暗与主题色控制。 |
+| [travel-postcard](travel-postcard/SKILL.md) | 根据参考照片生成钢笔淡彩旅行明信片，保留原图比例，包含氛围融合底色、四色色卡及英文手写标题与短句。 |
 
 ## 目录约定
 
